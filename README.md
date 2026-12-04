@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Project Management by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/project-management/](https://lancasteragentic.github.io/project-management/) and live at [https://universalmcp.app/category/collaboration-and-productivity](https://universalmcp.app/category/collaboration-and-productivity):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Agile, Scrum & Engineering Issue Trackers](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/agile-software-sprints-mcp-servers.md)** | 130 | [Docs Page](https://lancasteragentic.github.io/project-management/agile-software-sprints/) |
+| **[Agency Project Management & Client Delivery](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/agency-client-delivery-mcp-servers.md)** | 178 | [Docs Page](https://lancasteragentic.github.io/project-management/agency-client-delivery/) |
+| **[Portfolio Management (PPM) & Resource Capacity](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/portfolio-ppm-resource-planning-mcp-servers.md)** | 186 | [Docs Page](https://lancasteragentic.github.io/project-management/portfolio-ppm-resource-planning/) |
+| **[Kanban Boards & Team Work Management](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/kanban-task-boards-mcp-servers.md)** | 263 | [Docs Page](https://lancasteragentic.github.io/project-management/kanban-task-boards/) |
+| **[Product Roadmaps, Discovery & Prioritization](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/product-roadmaps-feedback-mcp-servers.md)** | 282 | [Docs Page](https://lancasteragentic.github.io/project-management/product-roadmaps-feedback/) |
+| **[Creative Ops, Design Proofing & Asset Approvals](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/creative-proofing-approvals-mcp-servers.md)** | 166 | [Docs Page](https://lancasteragentic.github.io/project-management/creative-proofing-approvals/) |
+| **[Billable Time Tracking & Project Costing](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/time-tracking-billable-hours-mcp-servers.md)** | 340 | [Docs Page](https://lancasteragentic.github.io/project-management/time-tracking-billable-hours/) |
+| **[OKRs, Strategic Goals & EOS/Traction Scorecards](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/okr-goal-alignment-mcp-servers.md)** | 124 | [Docs Page](https://lancasteragentic.github.io/project-management/okr-goal-alignment/) |
+| **[Work Intake, Request Queues & Ops Ticketing](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/work-intake-requests-mcp-servers.md)** | 161 | [Docs Page](https://lancasteragentic.github.io/project-management/work-intake-requests/) |
+| **[Gantt Charts, Critical Path & Enterprise Delivery](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/gantt-waterfall-scheduling-mcp-servers.md)** | 256 | [Docs Page](https://lancasteragentic.github.io/project-management/gantt-waterfall-scheduling/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Project Management Software Integrations
 
 | Software | Category | Description | Connect |
