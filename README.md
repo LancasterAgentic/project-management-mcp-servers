@@ -1,15 +1,15 @@
-# Project Management MCP Servers for ChatGPT, Claude & Gemini (751 Software Tools)
+# Project Management MCP Servers for ChatGPT, Claude & Gemini (855 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **751 project management, task tracking, agile workflow, kanban, and roadmap software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **855 project management, task tracking, agile workflow, kanban, and roadmap software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **195,884** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (195,884 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
@@ -17,26 +17,6 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
-
-<!-- START:BUSINESS_SUBCATEGORIES -->
-## Browse Project Management by Business Sub-Category (10 Niche Guides)
-
-Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/project-management/](https://lancasteragentic.github.io/project-management/) and live at [https://universalmcp.app/category/collaboration-and-productivity](https://universalmcp.app/category/collaboration-and-productivity):
-
-| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
-|---|---:|---|
-| **[Agile, Scrum & Engineering Issue Trackers](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/agile-software-sprints-mcp-servers.md)** | 130 | [Docs Page](https://lancasteragentic.github.io/project-management/agile-software-sprints/) |
-| **[Agency Project Management & Client Delivery](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/agency-client-delivery-mcp-servers.md)** | 178 | [Docs Page](https://lancasteragentic.github.io/project-management/agency-client-delivery/) |
-| **[Portfolio Management (PPM) & Resource Capacity](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/portfolio-ppm-resource-planning-mcp-servers.md)** | 186 | [Docs Page](https://lancasteragentic.github.io/project-management/portfolio-ppm-resource-planning/) |
-| **[Kanban Boards & Team Work Management](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/kanban-task-boards-mcp-servers.md)** | 263 | [Docs Page](https://lancasteragentic.github.io/project-management/kanban-task-boards/) |
-| **[Product Roadmaps, Discovery & Prioritization](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/product-roadmaps-feedback-mcp-servers.md)** | 282 | [Docs Page](https://lancasteragentic.github.io/project-management/product-roadmaps-feedback/) |
-| **[Creative Ops, Design Proofing & Asset Approvals](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/creative-proofing-approvals-mcp-servers.md)** | 166 | [Docs Page](https://lancasteragentic.github.io/project-management/creative-proofing-approvals/) |
-| **[Billable Time Tracking & Project Costing](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/time-tracking-billable-hours-mcp-servers.md)** | 340 | [Docs Page](https://lancasteragentic.github.io/project-management/time-tracking-billable-hours/) |
-| **[OKRs, Strategic Goals & EOS/Traction Scorecards](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/okr-goal-alignment-mcp-servers.md)** | 124 | [Docs Page](https://lancasteragentic.github.io/project-management/okr-goal-alignment/) |
-| **[Work Intake, Request Queues & Ops Ticketing](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/work-intake-requests-mcp-servers.md)** | 161 | [Docs Page](https://lancasteragentic.github.io/project-management/work-intake-requests/) |
-| **[Gantt Charts, Critical Path & Enterprise Delivery](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/industries/gantt-waterfall-scheduling-mcp-servers.md)** | 256 | [Docs Page](https://lancasteragentic.github.io/project-management/gantt-waterfall-scheduling/) |
-
-<!-- END:BUSINESS_SUBCATEGORIES -->
 
 ## Featured Project Management Software Integrations
 
@@ -60,16 +40,16 @@ Jump straight to curated sub-industry MCP guides with real-world buyer prompts, 
 
 ---
 
-## Browse All 751 Project Management MCP Servers (4 Shards)
+## Browse All 855 Project Management MCP Servers (4 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards linked directly via `/blob/main/stacks/part-*.md` so GitHub and search crawlers index 100% of endpoints without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 238 | `0nTask` to `GanttSnap` | 59.9 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-001.md) |
-| **Part 002** | 241 | `GanttTool` to `Project Widgets` | 60.0 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-002.md) |
-| **Part 003** | 238 | `Projectal` to `WinGo Plan` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-003.md) |
-| **Part 004** | 34 | `WIQRO` to `{yourcompany}os` | 9.8 KB | [Browse 34 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 001** | 241 | `0nTask` to `FlexiProject` | 60.3 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 243 | `Flokzu` to `Outsprinter` | 60.6 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 241 | `Paca` to `Team Pulse` | 60.6 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 130 | `Team Suite AI` to `{yourcompany}os` | 33.2 KB | [Browse 130 Tools](https://github.com/LancasterAgentic/project-management-mcp-servers/blob/main/stacks/part-004.md) |
 
 ---
 
