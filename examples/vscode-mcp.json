@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "asana": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/asana"
+    },
+    "jira": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/jira"
+    },
+    "monday-com": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/monday-com"
+    }
+  }
+}
